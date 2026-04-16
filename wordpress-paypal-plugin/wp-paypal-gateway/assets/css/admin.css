@@ -1,0 +1,19 @@
+/* WP PayPal Gateway – Admin */
+
+.wpp-admin-wrap pre {
+    background: #f0f0f1;
+    padding: 14px 18px;
+    border-radius: 4px;
+    border-left: 4px solid #009cde;
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-x: auto;
+}
+
+.wpp-admin-wrap .notice.inline {
+    margin: 12px 0;
+}
+
+.wpp-admin-wrap h2 {
+    margin-top: 30px;
+}
